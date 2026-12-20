@@ -65,7 +65,9 @@ Change the button text and the line below it, and put the same name in `data-hot
 
 The site works on any static host. With GitHub Pages: go to the repository **Settings → Pages**, choose **Deploy from a branch**, then pick the branch and the `/ (root)` folder.
 
-To preview locally, open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
+To preview locally in Visual Studio Code: open this folder, install the recommended **Live Server** extension when VS Code asks, then right-click `index.html` and choose **Open with Live Server** (or click **Go Live** in the status bar). The site opens at http://127.0.0.1:5500 and reloads whenever you save a file.
+
+Without VS Code, open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
 
 ## Design notes
 
