@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 280" fill="none">
+  <defs>
+    <radialGradient id="light" cx="60" cy="150" r="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff1c4"/>
+      <stop offset=".55" stop-color="#f5c76a"/>
+      <stop offset="1" stop-color="#c9822e"/>
+    </radialGradient>
+  </defs>
+  <!-- chain -->
+  <path d="M60 0V46" stroke="#c9a45c" stroke-width="2" stroke-dasharray="5 3"/>
+  <!-- crescent finial -->
+  <path d="M65 50a8 8 0 1 1-6-12 6.5 6.5 0 1 0 6 12Z" fill="#e3c88a"/>
+  <path d="M60 56V64" stroke="#c9a45c" stroke-width="2"/>
+  <!-- dome cap -->
+  <path d="M34 92C34 74 46 64 60 64s26 10 26 28Z" fill="#2a2416" stroke="#c9a45c" stroke-width="2"/>
+  <path d="M28 92H92v8H28Z" fill="#c9a45c"/>
+  <!-- glass body -->
+  <path d="M32 100H88l8 22v58l-8 22H32l-8-22v-58Z" fill="url(#light)" stroke="#c9a45c" stroke-width="2.5"/>
+  <!-- frame & pointed-arch windows -->
+  <g stroke="#7a5a26" stroke-width="2">
+    <path d="M47 100v102M73 100v102"/>
+    <path d="M24 122H96M24 180H96"/>
+  </g>
+  <g stroke="#c9a45c" stroke-width="1.6">
+    <path d="M30 176v-36c0-10 5-14 10-18 5 4 10 8 10 18v36"/>
+    <path d="M50 176v-36c0-10 5-14 10-18 5 4 10 8 10 18v36"/>
+    <path d="M70 176v-36c0-10 5-14 10-18 5 4 10 8 10 18v36"/>
+  </g>
+  <!-- base -->
+  <path d="M30 202H90l-10 16H40Z" fill="#2a2416" stroke="#c9a45c" stroke-width="2"/>
+  <path d="M46 218h28l-8 12H54Z" fill="#c9a45c"/>
+  <path d="M60 230v24" stroke="#c9a45c" stroke-width="2"/>
+  <path d="M55 254h10l-5 14Z" fill="#c9a45c"/>
+</svg>

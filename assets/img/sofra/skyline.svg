@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 140" fill="#c9a45c">
+  <!-- water -->
+  <path d="M0 134H800" stroke="#c9a45c" stroke-width="1.5"/>
+  <path d="M120 139h90M330 139h140M590 139h80" stroke="#c9a45c" stroke-width="1" opacity=".6"/>
+  <!-- low town -->
+  <path d="M0 134v-14h40v-8h26v22ZM150 134v-12h34v-10h30v22ZM560 134v-16h36v-6h28v22ZM700 134v-10h44v-8h26v18h30v0Z" opacity=".7"/>
+  <!-- far left mosque -->
+  <path d="M70 134v-26h60v26Z"/>
+  <path d="M74 108c0-16 12-26 26-26s26 10 26 26Z"/>
+  <path d="M99 82V70h2v12Z"/>
+  <path d="M60 134V84h5v50ZM59 84l3.5-20L66 84ZM58 96h9v3h-9Z"/>
+  <!-- main mosque -->
+  <path d="M290 134v-38h220v38Z"/>
+  <path d="M318 98c0-46 36-72 82-72s82 26 82 72Z"/>
+  <path d="M399 26V8h2v18Z"/>
+  <path d="M404 8a5 5 0 1 1-4-7 4 4 0 1 0 4 7Z"/>
+  <path d="M270 112c0-24 18-38 40-38s40 14 40 38ZM450 112c0-24 18-38 40-38s40 14 40 38Z"/>
+  <path d="M250 120c0-14 10-22 22-22s22 8 22 22ZM506 120c0-14 10-22 22-22s22 8 22 22Z"/>
+  <path d="M250 134v-16h300v16Z"/>
+  <!-- minarets -->
+  <g>
+    <path d="M226 134V40h7v94ZM225 40l4.5-34L234 40ZM222 66h15v4h-15ZM223 92h13v3h-13Z"/>
+    <path d="M567 134V40h7v94ZM566 40l4.5-34L575 40ZM563 66h15v4h-15ZM564 92h13v3h-13Z"/>
+    <path d="M262 134V64h6v70ZM261 64l4-26 4 26ZM258 82h14v3h-14Z"/>
+    <path d="M532 134V64h6v70ZM531 64l4-26 4 26ZM528 82h14v3h-14Z"/>
+  </g>
+  <!-- far right mosque -->
+  <path d="M640 134v-22h54v22Z"/>
+  <path d="M644 112c0-14 10-24 23-24s23 10 23 24Z"/>
+  <path d="M666 88V76h2v12Z"/>
+  <path d="M700 134V90h5v44ZM699 90l3.5-18L706 90ZM697 102h9v3h-9Z"/>
+  <!-- palms -->
+  <g fill="none" stroke="#c9a45c" stroke-width="2" stroke-linecap="round">
+    <path d="M30 134c-2-18 0-32 6-44M36 90c-8-4-18-2-24 4M36 90c-2-8-10-12-18-12M36 90c6-6 16-6 22 0M36 90c4-8 12-10 18-8"/>
+    <path d="M196 134c2-16 0-28-4-38M192 96c-8-2-16 2-20 8M192 96c4-6 12-8 18-4M192 96c-2-6-8-10-14-10"/>
+    <path d="M612 134c-2-16 0-28 4-38M616 96c8-2 16 2 20 8M616 96c-4-6-12-8-18-4M616 96c2-6 8-10 14-10"/>
+    <path d="M774 134c2-18 0-32-6-44M768 90c8-4 18-2 24 4M768 90c2-8 10-12 18-12M768 90c-6-6-16-6-22 0"/>
+  </g>
+</svg>

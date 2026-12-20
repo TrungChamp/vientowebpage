@@ -3,25 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sofrá Halal Restaurant · Sunset Town, Phú Quốc · Viento</title>
-  <meta name="description" content="Sofrá Halal Restaurant by Viento, at 115 Sorento, Sunset Town, Phú Quốc, An Giang. Book a table, see the menu and get directions.">
-  <meta name="theme-color" content="#1f3036">
+  <title>Sofrá Halal Restaurant · Turkish food in Sunset Town, Phú Quốc · Viento</title>
+  <meta name="description" content="Sofrá Halal Restaurant by Viento: Turkish charcoal-grilled kebabs, pide, mezze and sharing combos at 115 Sorento, Sunset Town, Phú Quốc.">
+  <meta name="theme-color" content="#13231c">
   <meta property="og:title" content="Sofrá Halal Restaurant · Viento">
-  <meta property="og:description" content="Halal dining at 115 Sorento, Sunset Town, Phú Quốc.">
+  <meta property="og:description" content="Turkish halal food in Sunset Town, Phú Quốc: kebabs from the charcoal grill, pide, mezze and sharing combos.">
   <meta property="og:type" content="restaurant">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Marcellus&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&family=Marcellus&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/sofra.css">
 
-  <!-- Helps Google show the restaurant correctly. Fill in telephone and openingHours when known. -->
+  <!-- Helps Google show the restaurant correctly. Add telephone and openingHours when known. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Restaurant",
     "name": "Sofrá Halal Restaurant",
     "brand": { "@type": "Brand", "name": "Viento" },
+    "servesCuisine": ["Turkish", "Halal"],
+    "priceRange": "75.000đ – 2.480.000đ",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "115 Sorento, Sunset Town",
@@ -30,14 +33,15 @@
       "addressCountry": "VN"
     },
     "hasMap": "https://www.google.com/maps?q=Sofr%C3%A1+Halal+Restaurant+-+Sunset+Town+Phu+Quoc,+Sunset+town,+115+Sorento,+Ph%C3%BA+Qu%E1%BB%91c,+An+Giang&ftid=0x31a7970057374c6d:0x2503b5e7414a9f55",
+    "hasMenu": "restaurant.html#menu",
     "sameAs": ["https://www.facebook.com/share/1FUJtk5Huh/"]
   }
   </script>
 </head>
-<body>
+<body class="theme-sofra">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header site-header--evening">
+  <header class="site-header site-header--sofra">
     <div class="wrap site-header__inner">
       <a class="brand" href="index.html" aria-label="Viento home">Viento</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
@@ -51,7 +55,7 @@
             </a>
           </li>
           <li><a href="restaurant.html" aria-current="page">Restaurant</a></li>
-          <li><a href="index.html#story">Our story</a></li>
+          <li><a href="#menu">Menu</a></li>
           <li><a href="#visit">Visit us</a></li>
         </ul>
       </nav>
@@ -59,77 +63,202 @@
   </header>
 
   <main id="main">
-    <!-- Hero -->
-    <section class="r-hero on-evening" aria-labelledby="r-title">
-      <div class="wrap r-hero__grid">
-        <div>
-          <span class="status status--open">Open now</span>
-          <h1 id="r-title">Sofrá <span class="r-hero__sub">Halal Restaurant</span></h1>
-          <p class="lede">Halal dining in Sunset Town, Phú Quốc. The first Viento place to open its doors.</p>
+    <!-- Hero: arched window between two lanterns, skyline below -->
+    <section class="s-hero sofra-dark" aria-labelledby="r-title">
+      <img class="s-hero__lantern s-hero__lantern--left lantern" src="assets/img/sofra/lantern.svg" alt="" width="120" height="280">
+      <img class="s-hero__lantern s-hero__lantern--right lantern" src="assets/img/sofra/lantern.svg" alt="" width="120" height="280">
+
+      <div class="wrap">
+        <div class="s-arch">
+          <svg class="s-arch__frame" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <path class="fill" d="M0 100V34C0 18 26 8 50 0C74 8 100 18 100 34V100Z"/>
+            <path stroke-width="2" d="M0 100V34C0 18 26 8 50 0C74 8 100 18 100 34V100"/>
+            <path stroke-width="1" d="M3 100V35C3 21 27 11.5 50 4C73 11.5 97 21 97 35V100"/>
+          </svg>
+          <img class="s-crescent" src="assets/img/sofra/crescent.svg" alt="" width="40" height="40">
+          <span class="status status--gold">Open now</span>
+          <h1 id="r-title">Sofrá <span class="s-hero__sub">Halal Restaurant</span></h1>
+          <div class="s-divider" aria-hidden="true"><span></span></div>
+          <p class="lede">Turkish halal food in Sunset Town, Phú Quốc: kebabs from the charcoal grill, pide, mezze and platters to share.</p>
           <div class="actions">
-            <a class="btn btn--amber" href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Message us to book</a>
-            <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sofr%C3%A1+Halal+Restaurant+-+Sunset+Town+Phu+Quoc,+Sunset+town,+115+Sorento,+Ph%C3%BA+Qu%E1%BB%91c,+An+Giang" target="_blank" rel="noopener">Get directions</a>
+            <a class="btn btn--gold" href="#menu">See the menu</a>
+            <a class="btn btn--gold-outline" href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Message us to book</a>
           </div>
         </div>
-        <div class="r-hero__art">
-          <img src="assets/img/restaurant-lamp.svg" alt="" width="400" height="320">
-        </div>
       </div>
+
+      <div class="s-seal" aria-label="Halal"><span lang="ar">حلال</span><span>Halal</span></div>
+      <div class="sofra-skyline" aria-hidden="true"></div>
     </section>
 
     <!-- About -->
-    <section class="section about" aria-labelledby="about-title">
-      <div class="wrap about__grid">
-        <h2 id="about-title">About Sofrá</h2>
-        <div class="about__text">
-          <!-- EDIT: replace the bracketed text with a short description of the restaurant -->
-          <p><span class="todo">[Two or three sentences about the food: the cuisine, the dishes people come back for, and who cooks them.]</span></p>
-          <p>Sofrá is a halal restaurant, and every dish on the menu is prepared to halal standards. You'll find us in Sunset Town, on the south of Phú Quốc island.</p>
+    <section class="s-about sofra-parchment" aria-labelledby="about-title">
+      <span class="orn orn--tl" aria-hidden="true"></span><span class="orn orn--tr" aria-hidden="true"></span>
+      <span class="orn orn--bl" aria-hidden="true"></span><span class="orn orn--br" aria-hidden="true"></span>
+      <div class="wrap s-about__grid">
+        <div>
+          <h2 id="about-title">About Sofrá</h2>
+          <div class="s-divider" aria-hidden="true"><span></span></div>
+        </div>
+        <div class="s-about__text">
+          <p>Sofrá cooks Turkish halal food in Sunset Town, on the south of Phú Quốc. Shish kebabs of chicken, beef and lamb come off the charcoal grill, pide comes out of the oven, and there's hummus and cacik to share.</p>
+          <p>Coming as a group? Our sharing combos feed from 2 up to 8 people.</p>
+          <p>Every dish on the menu is halal.</p>
         </div>
       </div>
     </section>
 
-    <!-- Menu highlights -->
-    <section class="section menu" aria-labelledby="menu-title">
+    <!-- Menu -->
+    <section class="s-menu sofra-dark" id="menu" aria-labelledby="menu-title">
       <div class="wrap">
-        <div class="section-head">
-          <h2 id="menu-title">On the menu</h2>
-          <p>A few of our favourites. For the full menu, message us on Facebook.</p>
+        <div class="s-menu__head">
+          <img class="s-crescent" src="assets/img/sofra/crescent.svg" alt="" width="40" height="40">
+          <h2 class="s-section-title" id="menu-title">The menu</h2>
+          <div class="s-divider" aria-hidden="true"><span></span></div>
+          <p lang="vi">Thực đơn</p>
         </div>
 
-        <!-- EDIT: one <li> per dish. Copy a block to add more. -->
-        <ul class="menu__list">
-          <li class="menu__item">
-            <h3><span class="todo">[Dish name]</span></h3>
-            <span class="menu__price"><span class="todo">[Price]</span></span>
-            <p><span class="todo">[One line describing the dish]</span></p>
-          </li>
-          <li class="menu__item">
-            <h3><span class="todo">[Dish name]</span></h3>
-            <span class="menu__price"><span class="todo">[Price]</span></span>
-            <p><span class="todo">[One line describing the dish]</span></p>
-          </li>
-          <li class="menu__item">
-            <h3><span class="todo">[Dish name]</span></h3>
-            <span class="menu__price"><span class="todo">[Price]</span></span>
-            <p><span class="todo">[One line describing the dish]</span></p>
-          </li>
-          <li class="menu__item">
-            <h3><span class="todo">[Dish name]</span></h3>
-            <span class="menu__price"><span class="todo">[Price]</span></span>
-            <p><span class="todo">[One line describing the dish]</span></p>
-          </li>
-        </ul>
+        <!-- EDIT: each dish is one <li class="s-item">. Copy a block to add a dish. -->
+        <div class="s-menu__grid">
+          <article class="s-panel sofra-parchment" aria-labelledby="cat-starters">
+            <span class="orn orn--tl" aria-hidden="true"></span><span class="orn orn--tr" aria-hidden="true"></span>
+            <span class="orn orn--bl" aria-hidden="true"></span><span class="orn orn--br" aria-hidden="true"></span>
+            <header class="s-banner"><span class="s-banner__inner">
+              <h3 id="cat-starters">Starters &amp; Sides</h3>
+              <p lang="vi">Món khai vị &amp; món ăn kèm</p>
+            </span></header>
+            <ul class="s-items">
+              <li class="s-item">
+                <h4>Hummus</h4>
+                <span class="s-price">130.000đ</span>
+                <p>Mashed chickpeas with tahini and spices.</p>
+                <p lang="vi">Sốt đậu gà nghiền với tahini và gia vị.</p>
+              </li>
+              <li class="s-item">
+                <h4>Cacik <small>(Tatator)</small></h4>
+                <span class="s-price">130.000đ</span>
+                <p>Yogurt and cucumber dip with garlic and mint.</p>
+                <p lang="vi">Sốt sữa chua dưa chuột với tỏi và bạc hà.</p>
+              </li>
+              <li class="s-item">
+                <h4>Mediterranean Salad</h4>
+                <span class="s-price">120.000đ</span>
+                <p>Fresh vegetables with feta cheese.</p>
+                <p lang="vi">Salad Địa Trung Hải với rau củ tươi và phô mai feta.</p>
+              </li>
+              <li class="s-item">
+                <h4>French Fries</h4>
+                <span class="s-price">75.000đ</span>
+                <p>Crispy fried potatoes.</p>
+                <p lang="vi">Khoai tây chiên giòn.</p>
+              </li>
+            </ul>
+          </article>
 
-        <a class="btn btn--ink" href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Ask about the menu</a>
+          <article class="s-panel sofra-parchment" aria-labelledby="cat-grill">
+            <span class="orn orn--tl" aria-hidden="true"></span><span class="orn orn--tr" aria-hidden="true"></span>
+            <span class="orn orn--bl" aria-hidden="true"></span><span class="orn orn--br" aria-hidden="true"></span>
+            <header class="s-banner"><span class="s-banner__inner">
+              <h3 id="cat-grill">Charcoal Grill</h3>
+              <p lang="vi">Món nướng than hoa</p>
+            </span></header>
+            <ul class="s-items">
+              <li class="s-item">
+                <h4>Chicken Shish Kebab</h4>
+                <span class="s-price">270.000đ</span>
+                <p lang="vi">Xiên gà nướng.</p>
+              </li>
+              <li class="s-item">
+                <h4>Beef Shish Kebab</h4>
+                <span class="s-price">325.000đ</span>
+                <p lang="vi">Xiên bò nướng.</p>
+              </li>
+              <li class="s-item">
+                <h4>Lamb Shish Kebab</h4>
+                <span class="s-price">380.000đ</span>
+                <p lang="vi">Xiên cừu nướng.</p>
+              </li>
+              <li class="s-item">
+                <h4>Grilled Chicken Wings</h4>
+                <span class="s-price">270.000đ</span>
+                <p lang="vi">Cánh gà nướng.</p>
+              </li>
+              <li class="s-item">
+                <h4>Chicken Kebap Wrap</h4>
+                <span class="s-price">160.000đ</span>
+                <p lang="vi">Bánh cuộn gà nướng.</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="s-panel sofra-parchment" aria-labelledby="cat-pide">
+            <span class="orn orn--tl" aria-hidden="true"></span><span class="orn orn--tr" aria-hidden="true"></span>
+            <span class="orn orn--bl" aria-hidden="true"></span><span class="orn orn--br" aria-hidden="true"></span>
+            <header class="s-banner"><span class="s-banner__inner">
+              <h3 id="cat-pide">Turkish Pide</h3>
+              <p lang="vi">Bánh Pide Thổ Nhĩ Kỳ</p>
+            </span></header>
+            <ul class="s-items">
+              <li class="s-item">
+                <h4>Chicken Pide</h4>
+                <span class="s-price">240.000đ</span>
+                <p lang="vi">Bánh Pide nhân gà.</p>
+              </li>
+              <li class="s-item">
+                <h4>Beef Pide</h4>
+                <span class="s-price">265.000đ</span>
+                <p lang="vi">Bánh Pide nhân bò.</p>
+              </li>
+              <li class="s-item">
+                <h4>Lamb Pide</h4>
+                <span class="s-price">275.000đ</span>
+                <p lang="vi">Bánh Pide nhân cừu.</p>
+              </li>
+              <li class="s-item">
+                <h4>Cheese Pide</h4>
+                <span class="s-price">190.000đ</span>
+                <p lang="vi">Bánh Pide phô mai.</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="s-panel sofra-parchment" aria-labelledby="cat-combos">
+            <span class="orn orn--tl" aria-hidden="true"></span><span class="orn orn--tr" aria-hidden="true"></span>
+            <span class="orn orn--bl" aria-hidden="true"></span><span class="orn orn--br" aria-hidden="true"></span>
+            <header class="s-banner"><span class="s-banner__inner">
+              <h3 id="cat-combos">Sharing Combos</h3>
+              <p lang="vi">Combo dành cho nhóm</p>
+            </span></header>
+            <ul class="s-items">
+              <li class="s-item">
+                <h4>Sofra Combo <small>For 2–3 people · 2–3 người</small></h4>
+                <span class="s-price">850.000đ</span>
+              </li>
+              <li class="s-item">
+                <h4>Mediterranean Feast <small>For 4–5 people · 4–5 người</small></h4>
+                <span class="s-price">1.520.000đ</span>
+              </li>
+              <li class="s-item">
+                <h4>Royal Sofra Feast <small>For 6–8 people · 6–8 người</small></h4>
+                <span class="s-price">2.480.000đ</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="s-menu__note">
+          <p>Prices in Vietnamese đồng. Questions about a dish? Message us.</p>
+          <a class="btn btn--gold-outline" href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Ask about the menu</a>
+        </div>
       </div>
+      <div class="sofra-skyline" aria-hidden="true"></div>
     </section>
 
     <!-- Visit -->
-    <section class="section visit on-evening" id="visit" aria-labelledby="visit-title">
+    <section class="s-visit sofra-dark" id="visit" aria-labelledby="visit-title">
       <div class="wrap visit__grid">
         <div class="visit__intro">
-          <h2 id="visit-title">Find us</h2>
+          <h2 class="s-section-title" id="visit-title">Find us</h2>
           <p>Message us on Facebook to book a table.</p>
           <dl class="facts">
             <div>
@@ -149,6 +278,9 @@
               <dd><a href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Sofrá Halal Restaurant</a></dd>
             </div>
           </dl>
+          <div class="actions" style="margin-top:2rem">
+            <a class="btn btn--gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sofr%C3%A1+Halal+Restaurant+-+Sunset+Town+Phu+Quoc,+Sunset+town,+115+Sorento,+Ph%C3%BA+Qu%E1%BB%91c,+An+Giang" target="_blank" rel="noopener">Get directions</a>
+          </div>
         </div>
 
         <div class="map">
@@ -160,10 +292,11 @@
             allowfullscreen></iframe>
         </div>
       </div>
+      <div class="sofra-skyline" aria-hidden="true"></div>
     </section>
 
-    <!-- Hotels teaser -->
-    <section class="section" aria-labelledby="teaser-title">
+    <!-- Hotels teaser: keeps the Viento hotel look -->
+    <section class="section section--haze" aria-labelledby="teaser-title">
       <div class="wrap">
         <div class="hotels-teaser">
           <img src="assets/img/hotels/hotel-tower.svg" alt="" width="320" height="240">

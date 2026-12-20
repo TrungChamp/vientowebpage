@@ -11,9 +11,10 @@ No build step and no dependencies: plain HTML, CSS and a little JavaScript.
 ```
 index.html               Brand home: hero, the collection (1 open + 4 locked), story, visit
 restaurant.html          Sofrá Halal Restaurant: about, menu, hours, map, directions
-assets/css/styles.css    All styles (colors and fonts are variables at the top)
+assets/css/styles.css    Viento brand styles, hotels (colors and fonts are variables at the top)
+assets/css/sofra.css     Sofrá restaurant theme (green, gold, parchment, from the printed menu)
 assets/js/main.js        Mobile menu, locked-hotel dialog, footer year
-assets/img/              Lamp illustration, hotel drawings, favicon
+assets/img/              Hotel drawings, Sofrá ornaments (lantern, skyline, corners), favicon
 ```
 
 ## Fill in before launch
@@ -24,8 +25,8 @@ Placeholders are in square brackets and show up highlighted with amber stripes. 
 | --- | --- |
 | Opening days and hours | `index.html` (Visit section), `restaurant.html` (Find us) |
 | Phone number | `index.html` (Visit section), `restaurant.html` (Find us) |
-| Restaurant description | `restaurant.html` (About Sofrá) |
-| Menu dishes, descriptions, prices | `restaurant.html` (On the menu) |
+
+The menu on `restaurant.html` is filled in from the printed menu (starters & sides, charcoal grill, Turkish pide, sharing combos). Each dish is one `<li class="s-item">` block: copy one to add a dish, and change the price inside `<span class="s-price">`.
 
 When you replace a placeholder, remove its `<span class="todo">…</span>` wrapper too, so the stripes go away.
 
@@ -71,6 +72,6 @@ Without VS Code, open `index.html` in a browser, or run `python3 -m http.server`
 
 ## Design notes
 
-- Colors: Haze `#e4e9e6`, Paper `#f5f7f4`, Slate ink `#1e2a2e`, Evening `#1f3036`, Lamp amber `#e8a93c`. Amber is used only for things that are open or bookable.
-- Type: Marcellus for headings, Jost for text (Google Fonts).
+- Viento brand and hotels: Haze `#e4e9e6`, Paper `#f5f7f4`, Slate ink `#1e2a2e`, Lamp amber `#e8a93c`. Marcellus for headings, Jost for text.
+- Sofrá restaurant (matches the printed menu): Green `#13231c`, Gold `#c9a45c`, Parchment `#f3e3c1`, Brown ink `#3b2616`. Cinzel for headings, EB Garamond for text (supports Vietnamese).
 - The wind animation in the hero stops for visitors who have reduced motion turned on.
