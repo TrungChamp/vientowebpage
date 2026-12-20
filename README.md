@@ -14,7 +14,7 @@ restaurant.html          Sofrá Halal Restaurant: about, menu, hours, map, direc
 assets/css/styles.css    Viento brand styles, hotels (colors and fonts are variables at the top)
 assets/css/sofra.css     Sofrá restaurant theme (green, gold, parchment, from the printed menu)
 assets/js/main.js        Mobile menu, locked-hotel dialog, footer year
-assets/img/              Hotel drawings, Sofrá ornaments (lantern, skyline, corners), favicon
+assets/img/              Hotel drawings, Sofrá ornaments (lantern, skyline, corners), dish photos (menu/), favicon
 ```
 
 ## Fill in before launch
@@ -27,6 +27,8 @@ Placeholders are in square brackets and show up highlighted with amber stripes. 
 | Phone number | `index.html` (Visit section), `restaurant.html` (Find us) |
 
 The menu on `restaurant.html` is filled in from the printed menu (starters & sides, charcoal grill, Turkish pide, sharing combos). Each dish is one `<li class="s-item">` block: copy one to add a dish, and change the price inside `<span class="s-price">`.
+
+Dish photos are in `assets/img/menu/`. They were cropped from photos of the printed menu and upscaled 4× with an AI model (EDSR). To use better photos later, save them with the same file names (for example `hummus.jpg`) and they'll appear automatically.
 
 When you replace a placeholder, remove its `<span class="todo">…</span>` wrapper too, so the stripes go away.
 

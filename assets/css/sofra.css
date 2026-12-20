@@ -641,3 +641,87 @@
     margin: 1.75rem auto 0;
   }
 }
+
+/* ---------- Dish photos (cropped and upscaled from the printed menu) ---------- */
+
+.s-photo {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  border: 1px solid var(--s-gold);
+  border-radius: 6px;
+  background: var(--s-parchment-edge);
+  box-shadow: 0 6px 16px -10px rgba(59, 38, 22, 0.6);
+}
+
+/* Starters and grill: photo beside the text */
+.s-item--photo {
+  grid-template-columns: clamp(6rem, 30%, 11rem) minmax(0, 1fr) auto;
+  column-gap: 1.1rem;
+}
+
+.s-item--photo .s-photo {
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  aspect-ratio: 4 / 3;
+  align-self: start;
+}
+
+.s-item--photo h4,
+.s-item--photo p {
+  grid-column: 2;
+}
+
+.s-item--photo .s-price {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+/* Pide and combos: photo across the top of the item */
+.s-item--wide .s-photo,
+.s-item--feature .s-photo {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  margin-bottom: 0.75rem;
+}
+
+.s-item--wide .s-photo {
+  aspect-ratio: 3 / 1;
+}
+
+.s-item--feature .s-photo {
+  aspect-ratio: 16 / 9;
+}
+
+.s-item--wide h4,
+.s-item--feature h4 {
+  grid-row: 2;
+}
+
+.s-item--wide .s-price,
+.s-item--feature .s-price {
+  grid-row: 2;
+}
+
+.s-item--wide p,
+.s-item--feature p {
+  grid-column: 1;
+}
+
+@media (max-width: 480px) {
+  .s-item--photo {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+  }
+
+  .s-item--photo .s-photo {
+    grid-row: 1 / span 4;
+  }
+
+  .s-item--photo .s-price {
+    grid-column: 2;
+    grid-row: auto;
+    justify-self: start;
+    margin-top: 0.4rem;
+    order: 1;
+  }
+}
