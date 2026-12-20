@@ -77,3 +77,4 @@ Without VS Code, open `index.html` in a browser, or run `python3 -m http.server`
 - Viento brand and hotels: Haze `#e4e9e6`, Paper `#f5f7f4`, Slate ink `#1e2a2e`, Lamp amber `#e8a93c`. Marcellus for headings, Jost for text.
 - Sofrá restaurant (matches the printed menu): Green `#13231c`, Gold `#c9a45c`, Parchment `#f3e3c1`, Brown ink `#3b2616`. Cinzel for headings, EB Garamond for text (supports Vietnamese).
 - The wind animation in the hero stops for visitors who have reduced motion turned on.
+
