@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Viento · Hotels and restaurant in Phú Quốc</title>
+  <meta name="description" content="Viento is a hospitality brand with four hotels under construction and Sofrá Halal Restaurant, now open in Sunset Town, Phú Quốc.">
+  <meta name="theme-color" content="#e4e9e6">
+  <meta property="og:title" content="Viento">
+  <meta property="og:description" content="Four hotels on the way. Sofrá Halal Restaurant is open now in Sunset Town, Phú Quốc.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Marcellus&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html" aria-label="Viento home">Viento</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li>
+            <a href="#collection">
+              Hotels
+              <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg>
+              <span class="visually-hidden">(under construction)</span>
+            </a>
+          </li>
+          <li><a href="restaurant.html">Restaurant</a></li>
+          <li><a href="#story">Our story</a></li>
+          <li><a href="#visit">Visit us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: the wordmark in the wind -->
+    <section class="hero" aria-labelledby="hero-title">
+      <svg class="hero__wind" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g class="streams">
+          <path class="stream" d="M-40 120C260 90 520 160 760 128S1180 80 1480 118"/>
+          <path class="stream" d="M-40 210C300 180 560 250 820 214S1220 170 1480 206"/>
+          <path class="stream" d="M-40 300C240 280 600 330 900 296S1260 262 1480 290"/>
+          <path class="stream" d="M-40 470C320 440 640 500 960 462S1300 430 1480 456"/>
+          <path class="stream" d="M-40 590C280 570 580 620 880 586S1240 552 1480 580"/>
+          <path class="stream" d="M-40 690C340 670 660 720 980 684S1300 650 1480 676"/>
+          <path class="stream" d="M-40 790C260 770 600 820 900 788S1240 758 1480 782"/>
+        </g>
+        <g class="gusts">
+          <path class="gust" style="--dur:11s;--delay:-2s" d="M-40 120C260 90 520 160 760 128S1180 80 1480 118"/>
+          <path class="gust" style="--dur:8s;--delay:-5s" d="M-40 210C300 180 560 250 820 214S1220 170 1480 206"/>
+          <path class="gust" style="--dur:13s;--delay:-9s" d="M-40 300C240 280 600 330 900 296S1260 262 1480 290"/>
+          <path class="gust" style="--dur:9s;--delay:-1s" d="M-40 470C320 440 640 500 960 462S1300 430 1480 456"/>
+          <path class="gust" style="--dur:12s;--delay:-7s" d="M-40 590C280 570 580 620 880 586S1240 552 1480 580"/>
+          <path class="gust" style="--dur:10s;--delay:-4s" d="M-40 690C340 670 660 720 980 684S1300 650 1480 676"/>
+          <path class="gust" style="--dur:14s;--delay:-11s" d="M-40 790C260 770 600 820 900 788S1240 758 1480 782"/>
+        </g>
+      </svg>
+
+      <div class="wrap hero__inner">
+        <h1 class="wordmark" id="hero-title">Viento</h1>
+        <div class="hero__foot">
+          <p class="lede">Four hotels are on the way. Sofrá, our halal restaurant in Sunset Town, Phú Quốc, is already open.</p>
+          <div class="actions">
+            <a class="btn btn--amber" href="restaurant.html">Visit the restaurant</a>
+            <a class="btn btn--ghost" href="#collection">See the hotels</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The collection: 1 open restaurant + 4 locked hotels -->
+    <section class="section collection" id="collection" aria-labelledby="collection-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="collection-title">The collection</h2>
+          <p>One restaurant and four hotels. The hotels are still being built, so each stays locked until its opening day.</p>
+        </div>
+
+        <div class="collection__grid">
+          <!-- OPEN: Sofrá Halal Restaurant -->
+          <a class="property property--open" href="restaurant.html">
+            <span class="status status--open">Open now</span>
+            <div class="property__art">
+              <img src="assets/img/restaurant-lamp.svg" alt="" width="400" height="320">
+            </div>
+            <h3>Sofrá Halal Restaurant</h3>
+            <p>Halal dining at 115 Sorento, Sunset Town, Phú Quốc. The first Viento place to open its doors.</p>
+            <span class="btn btn--amber property__cta">Visit the restaurant</span>
+          </a>
+
+          <!--
+            LOCKED HOTELS
+            To reveal a name, set data-hotel-name and edit the <h3>.
+            To unlock a hotel when it opens, see README.md ("Unlocking a hotel").
+          -->
+          <article class="property property--locked">
+            <span class="lock-badge" aria-hidden="true"><svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg></span>
+            <div class="property__art"><img src="assets/img/hotels/hotel-tower.svg" alt="" width="320" height="240"></div>
+            <div class="property__body">
+              <p class="status status--locked">Under construction</p>
+              <h3><button class="property__trigger" type="button" data-locked data-hotel-name="" aria-haspopup="dialog">Viento Hotel</button></h3>
+              <p>Name and location to be announced</p>
+            </div>
+          </article>
+
+          <article class="property property--locked">
+            <span class="lock-badge" aria-hidden="true"><svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg></span>
+            <div class="property__art"><img src="assets/img/hotels/hotel-courtyard.svg" alt="" width="320" height="240"></div>
+            <div class="property__body">
+              <p class="status status--locked">Under construction</p>
+              <h3><button class="property__trigger" type="button" data-locked data-hotel-name="" aria-haspopup="dialog">Viento Hotel</button></h3>
+              <p>Name and location to be announced</p>
+            </div>
+          </article>
+
+          <article class="property property--locked">
+            <span class="lock-badge" aria-hidden="true"><svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg></span>
+            <div class="property__art"><img src="assets/img/hotels/hotel-terraces.svg" alt="" width="320" height="240"></div>
+            <div class="property__body">
+              <p class="status status--locked">Under construction</p>
+              <h3><button class="property__trigger" type="button" data-locked data-hotel-name="" aria-haspopup="dialog">Viento Hotel</button></h3>
+              <p>Name and location to be announced</p>
+            </div>
+          </article>
+
+          <article class="property property--locked">
+            <span class="lock-badge" aria-hidden="true"><svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg></span>
+            <div class="property__art"><img src="assets/img/hotels/hotel-villas.svg" alt="" width="320" height="240"></div>
+            <div class="property__body">
+              <p class="status status--locked">Under construction</p>
+              <h3><button class="property__trigger" type="button" data-locked data-hotel-name="" aria-haspopup="dialog">Viento Hotel</button></h3>
+              <p>Name and location to be announced</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="wrap story__grid">
+        <h2 id="story-title">Named for the wind</h2>
+        <div class="story__text">
+          <p>Viento is Spanish for wind: the sea breeze that arrives at the end of a hot day and keeps everyone at the table a little longer.</p>
+          <p>We're opening one place at a time. Sofrá, our halal restaurant in Sunset Town, Phú Quốc, came first. Four hotels are being built now, and each one stays locked here until its doors open.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit the restaurant -->
+    <section class="section visit on-evening" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit__grid">
+        <div class="visit__intro">
+          <h2 id="visit-title">Eat with us at Sofrá</h2>
+          <p>Halal food in Sunset Town, Phú Quốc. Message us on Facebook to book a table or ask about the menu.</p>
+          <div class="actions">
+            <a class="btn btn--amber" href="restaurant.html">See the restaurant</a>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sofr%C3%A1+Halal+Restaurant+-+Sunset+Town+Phu+Quoc,+Sunset+town,+115+Sorento,+Ph%C3%BA+Qu%E1%BB%91c,+An+Giang" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+
+        <dl class="facts">
+          <div>
+            <dt>Address</dt>
+            <dd><a href="https://www.google.com/maps?q=Sofr%C3%A1+Halal+Restaurant+-+Sunset+Town+Phu+Quoc,+Sunset+town,+115+Sorento,+Ph%C3%BA+Qu%E1%BB%91c,+An+Giang&amp;ftid=0x31a7970057374c6d:0x2503b5e7414a9f55" target="_blank" rel="noopener">115 Sorento, Sunset Town, Phú Quốc, An Giang</a></dd>
+          </div>
+          <div>
+            <dt>Hours</dt>
+            <dd><span class="todo">[Opening days and hours]</span></dd>
+          </div>
+          <div>
+            <dt>Phone</dt>
+            <dd><span class="todo">[Phone number]</span></dd>
+          </div>
+          <div>
+            <dt>Facebook</dt>
+            <dd><a href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Sofrá Halal Restaurant</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__grid">
+      <div>
+        <a class="brand" href="index.html">Viento</a>
+        <p>Four hotels under construction. Sofrá Halal Restaurant, open in Phú Quốc.</p>
+      </div>
+      <ul>
+        <li><a href="restaurant.html">Restaurant</a></li>
+        <li><a href="#collection">Hotels</a></li>
+        <li><a href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+      <p class="site-footer__legal">© <span data-year>2026</span> Viento. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Shown when someone opens a locked hotel -->
+  <dialog class="locked-dialog" id="locked-dialog" aria-labelledby="locked-title">
+    <span class="lock-badge" aria-hidden="true"><svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg></span>
+    <h2 id="locked-title" data-locked-title>This hotel is still under construction</h2>
+    <p>It stays locked until opening day. Follow us on Facebook to hear when bookings open.</p>
+    <div class="actions">
+      <a class="btn btn--ink" href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Follow on Facebook</a>
+      <button class="btn btn--ghost" type="button" data-close>Close</button>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

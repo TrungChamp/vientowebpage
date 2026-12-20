@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none" stroke="#71858b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M10 196H310"/>
+  <path d="M10 200H310" stroke-dasharray="2 5" opacity=".6"/>
+  <!-- villa 1 -->
+  <path d="M28 196V146H96V196"/>
+  <path d="M20 150L62 116L104 150"/>
+  <path d="M44 196V170H62V196M72 160h14v14H72z" stroke-width="1"/>
+  <!-- villa 2 -->
+  <path d="M120 196V138H196V196"/>
+  <path d="M112 142L158 104L204 142"/>
+  <path d="M136 196V166H156V196M166 152h18v16h-18z" stroke-width="1"/>
+  <!-- villa 3: frame only -->
+  <g stroke-dasharray="4 4" opacity=".75">
+    <path d="M222 196V146H290V196"/>
+    <path d="M214 150L256 116L298 150"/>
+  </g>
+  <g stroke-width="1" opacity=".85">
+    <path d="M222 146L290 196M290 146L222 196"/>
+    <path d="M256 116V196"/>
+  </g>
+  <!-- pool -->
+  <path d="M40 214H200" stroke-width="1"/>
+  <path d="M40 222H200" stroke-width="1"/>
+  <path d="M60 218c8-3 16 3 24 0s16-3 24 0 16 3 24 0 16-3 24 0" stroke-width="1" opacity=".7"/>
+  <!-- palm -->
+  <g stroke-width="1">
+    <path d="M304 196c-4-26-2-46 4-62"/>
+    <path d="M308 134c-10-6-22-4-30 4M308 134c-4-10-14-16-26-14M308 134c6-8 4-18-2-24"/>
+  </g>
+  <!-- dimension -->
+  <g stroke-width="1" opacity=".8">
+    <path d="M28 96H96M28 92v8M96 92v8"/>
+  </g>
+</svg>
