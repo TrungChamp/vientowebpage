@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sofrá Halal Restaurant · Turkish food in Sunset Town, Phú Quốc · Viento</title>
+  <title>Sofrá Halal Restaurant, Phú Quốc | Viento</title>
   <meta name="description" content="Sofrá Halal Restaurant by Viento: Turkish charcoal-grilled kebabs, pide, mezze and sharing combos at 115 Sorento, Sunset Town, Phú Quốc.">
   <meta name="theme-color" content="#13231c">
-  <meta property="og:title" content="Sofrá Halal Restaurant · Viento">
+  <meta property="og:title" content="Sofrá Halal Restaurant by Viento">
   <meta property="og:description" content="Turkish halal food in Sunset Town, Phú Quốc: kebabs from the charcoal grill, pide, mezze and sharing combos.">
   <meta property="og:type" content="restaurant">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&family=Marcellus&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Hanken+Grotesk:wght@400;500&amp;family=Marcellus&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
   <link rel="stylesheet" href="assets/css/sofra.css">
 
@@ -43,22 +43,16 @@
 
   <header class="site-header site-header--sofra">
     <div class="wrap site-header__inner">
-      <a class="brand" href="index.html" aria-label="Viento home">Viento</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Main">
         <ul>
-          <li>
-            <a href="index.html#collection">
-              Hotels
-              <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg>
-              <span class="visually-hidden">(under construction)</span>
-            </a>
-          </li>
+          <li><a href="index.html#hotels">Hotels <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="1"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg><span class="visually-hidden">(under construction)</span></a></li>
           <li><a href="restaurant.html" aria-current="page">Restaurant</a></li>
-          <li><a href="#menu">Menu</a></li>
-          <li><a href="#visit">Visit us</a></li>
+          <li><a href="index.html#story">Our story</a></li>
         </ul>
       </nav>
+      <a class="brand" href="index.html">Viento</a>
+      <a class="btn header-cta" href="#reserve">Reserve<span>&nbsp;a table</span></a>
     </div>
   </header>
 
@@ -76,13 +70,12 @@
             <path stroke-width="1" d="M3 100V35C3 21 27 11.5 50 4C73 11.5 97 21 97 35V100"/>
           </svg>
           <img class="s-crescent" src="assets/img/sofra/crescent.svg" alt="" width="40" height="40">
-          <span class="status status--gold">Open now</span>
           <h1 id="r-title">Sofrá <span class="s-hero__sub">Halal Restaurant</span></h1>
           <div class="s-divider" aria-hidden="true"><span></span></div>
           <p class="lede">Turkish halal food in Sunset Town, Phú Quốc: kebabs from the charcoal grill, pide, mezze and platters to share.</p>
           <div class="actions">
             <a class="btn btn--gold" href="#menu">See the menu</a>
-            <a class="btn btn--gold-outline" href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Message us to book</a>
+            <a class="btn btn--gold-outline" href="#reserve">Reserve a table</a>
           </div>
         </div>
       </div>
@@ -90,6 +83,45 @@
       <div class="s-seal" aria-label="Halal"><span lang="ar">حلال</span><span>Halal</span></div>
       <div class="sofra-skyline" aria-hidden="true"></div>
     </section>
+
+    <!-- Reservation bar -->
+    <div class="s-reserve sofra-dark">
+      <div class="wrap">
+        <form class="reserve" id="reserve" data-reserve action="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" aria-label="Reserve a table">
+          <div class="reserve__field">
+            <label for="r-place">Where</label>
+            <select id="r-place" name="place">
+              <option value="sofra">Sofrá, Phú Quốc</option>
+              <!-- Enable an option when its hotel opens -->
+              <option disabled>Viento hotels (not open yet)</option>
+            </select>
+          </div>
+          <div class="reserve__field">
+            <label for="r-date">Date</label>
+            <input id="r-date" name="date" type="date" required>
+          </div>
+          <div class="reserve__field">
+            <label for="r-time">Time</label>
+            <input id="r-time" name="time" type="time" value="19:00" step="900" required>
+          </div>
+          <div class="reserve__field">
+            <label for="r-guests">Guests</label>
+            <select id="r-guests" name="guests">
+              <option value="1">1 guest</option>
+              <option value="2" selected>2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+              <option value="5">5 guests</option>
+              <option value="6">6 guests</option>
+              <option value="7">7 guests</option>
+              <option value="8">8 guests</option>
+              <option value="more than 8">More than 8</option>
+            </select>
+          </div>
+          <button class="btn btn--gold" type="submit">Request a table</button>
+        </form>
+      </div>
+    </div>
 
     <!-- About -->
     <section class="s-about sofra-parchment" aria-labelledby="about-title">
@@ -275,26 +307,28 @@
       <div class="wrap visit__grid">
         <div class="visit__intro">
           <h2 class="s-section-title" id="visit-title">Find us</h2>
-          <p>Message us on Facebook to book a table.</p>
           <dl class="facts">
             <div>
               <dt>Address</dt>
               <dd><a href="https://www.google.com/maps?q=Sofr%C3%A1+Halal+Restaurant+-+Sunset+Town+Phu+Quoc,+Sunset+town,+115+Sorento,+Ph%C3%BA+Qu%E1%BB%91c,+An+Giang&amp;ftid=0x31a7970057374c6d:0x2503b5e7414a9f55" target="_blank" rel="noopener">115 Sorento, Sunset Town, Phú Quốc, An Giang</a></dd>
             </div>
+            <!-- EDIT: replace with the real opening hours, for example: Every day, 10:00 to 22:00 -->
             <div>
               <dt>Hours</dt>
-              <dd><span class="todo">[Opening days and hours]</span></dd>
+              <dd><a href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Message us for today's hours</a></dd>
             </div>
+            <!-- EDIT: add the phone number, then remove these comment marks
             <div>
               <dt>Phone</dt>
-              <dd><span class="todo">[Phone number]</span></dd>
+              <dd><a href="tel:+84000000000">+84 000 000 000</a></dd>
             </div>
+            -->
             <div>
               <dt>Facebook</dt>
               <dd><a href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Sofrá Halal Restaurant</a></dd>
             </div>
           </dl>
-          <div class="actions" style="margin-top:2rem">
+          <div class="actions">
             <a class="btn btn--gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sofr%C3%A1+Halal+Restaurant+-+Sunset+Town+Phu+Quoc,+Sunset+town,+115+Sorento,+Ph%C3%BA+Qu%E1%BB%91c,+An+Giang" target="_blank" rel="noopener">Get directions</a>
           </div>
         </div>
@@ -311,35 +345,58 @@
       <div class="sofra-skyline" aria-hidden="true"></div>
     </section>
 
-    <!-- Hotels teaser: keeps the Viento hotel look -->
-    <section class="section section--haze" aria-labelledby="teaser-title">
-      <div class="wrap">
-        <div class="hotels-teaser">
-          <img src="assets/img/hotels/hotel-tower.svg" alt="" width="320" height="240">
-          <div class="hotels-teaser__text">
-            <h2 id="teaser-title">Stay with Viento, soon</h2>
-            <p>Four Viento hotels are under construction. Each one stays locked until it opens, and you'll hear about it here first.</p>
-          </div>
-          <a class="btn btn--ghost" href="index.html#collection">See the hotels</a>
+    <!-- Hotels teaser -->
+    <section class="hotels hotels--teaser" aria-labelledby="teaser-title">
+      <div class="wrap hotels__head">
+        <h2 id="teaser-title">One day, you will stay the night</h2>
+        <div>
+          <p>Four Viento hotels are under construction. Each stays locked until the day it opens.</p>
+          <a class="btn btn--line" href="index.html#hotels">See the hotels</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap site-footer__grid">
-      <div>
-        <a class="brand" href="index.html">Viento</a>
-        <p>Four hotels under construction. Sofrá Halal Restaurant, open in Phú Quốc.</p>
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div>
+          <a class="brand" href="index.html">Viento</a>
+          <p>Spanish for wind.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="index.html#hotels">Hotels</a></li>
+            <li><a href="restaurant.html">Sofrá Halal Restaurant</a></li>
+            <li><a href="restaurant.html#menu">Menu</a></li>
+            <li><a href="index.html#story">Our story</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="https://www.google.com/maps?q=Sofr%C3%A1+Halal+Restaurant+-+Sunset+Town+Phu+Quoc,+Sunset+town,+115+Sorento,+Ph%C3%BA+Qu%E1%BB%91c,+An+Giang&amp;ftid=0x31a7970057374c6d:0x2503b5e7414a9f55" target="_blank" rel="noopener">115 Sorento, Sunset Town, Phú Quốc, An Giang</a></li>
+            <li><a href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+        </div>
       </div>
-      <ul>
-        <li><a href="restaurant.html">Restaurant</a></li>
-        <li><a href="index.html#collection">Hotels</a></li>
-        <li><a href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Facebook</a></li>
-      </ul>
       <p class="site-footer__legal">© <span data-year>2026</span> Viento. All rights reserved.</p>
     </div>
   </footer>
+
+  <!-- Table request: the guest sends this message on Facebook -->
+  <dialog class="dialog" id="reserve-dialog" aria-labelledby="reserve-title">
+    <h2 id="reserve-title">Send your request</h2>
+    <p>We take reservations by Facebook message. Yours is written below. Your table is booked once we reply to confirm.</p>
+    <label for="reserve-message">Your message</label>
+    <textarea id="reserve-message"></textarea>
+    <div class="actions">
+      <button class="btn btn--ink" type="button" data-send>Copy and open Facebook</button>
+      <button class="btn btn--line" type="button" data-close>Close</button>
+    </div>
+    <p class="dialog__status" data-status role="status"></p>
+  </dialog>
 
   <script src="assets/js/main.js" defer></script>
 </body>

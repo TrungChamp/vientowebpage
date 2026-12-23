@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none" stroke="#71858b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none" stroke="#b9c8c6" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
   <!-- ground -->
   <path d="M14 214H306"/>
   <path d="M14 218H306" stroke-dasharray="2 5" opacity=".6"/>

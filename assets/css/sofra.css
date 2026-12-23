@@ -2,7 +2,7 @@
    Sofrá theme — used by the restaurant page and the restaurant pieces of
    the home page. Taken from the restaurant's printed menu: deep green-black,
    gold double frames and filigree, parchment panels, lanterns, skyline.
-   Hotels keep the Viento drafting-paper style from styles.css.
+   The hotels and brand pieces are styled in styles.css.
    ========================================================================== */
 
 :root {
@@ -111,29 +111,6 @@
   background: rgba(201, 164, 92, 0.12);
 }
 
-.btn--green {
-  background: var(--s-green);
-  color: var(--s-gold-light);
-  border-color: var(--s-gold);
-}
-
-.btn--green:hover {
-  background: var(--s-green-2);
-}
-
-.status--gold {
-  color: var(--s-gold-light);
-}
-
-.status--gold::before {
-  content: "";
-  width: 0.6rem;
-  height: 0.6rem;
-  border-radius: 50%;
-  background: var(--s-gold-light);
-  box-shadow: 0 0 0 4px rgba(201, 164, 92, 0.22), 0 0 14px 2px rgba(227, 200, 138, 0.55);
-}
-
 .lantern {
   filter: drop-shadow(0 0 22px rgba(245, 199, 106, 0.55));
 }
@@ -145,25 +122,19 @@
 }
 
 .site-header--sofra {
-  background: rgba(19, 35, 28, 0.92);
+  background: var(--s-green);
   color: var(--s-cream-text);
 }
 
-.site-header--sofra.is-scrolled {
-  border-bottom-color: rgba(201, 164, 92, 0.4);
+@media (max-width: 860px) {
+  .site-header--sofra .site-nav {
+    background: var(--s-green);
+  }
 }
 
 .site-header--sofra .site-nav a[aria-current="page"],
 .site-header--sofra .site-nav a:hover {
-  border-bottom-color: var(--s-gold);
   color: var(--s-gold-light);
-}
-
-@media (max-width: 760px) {
-  .site-header--sofra .site-nav {
-    background: var(--s-green);
-    border-bottom-color: rgba(201, 164, 92, 0.35);
-  }
 }
 
 /* Hero: arched window between two lanterns */
@@ -217,10 +188,6 @@
 
 .s-arch > *:not(svg) {
   position: relative;
-}
-
-.s-arch .status {
-  margin-bottom: 1rem;
 }
 
 .s-crescent {
@@ -550,72 +517,105 @@
   z-index: 1;
 }
 
-/* The hotel teaser keeps the Viento look on its own haze band */
-.section--haze {
-  background: var(--haze);
-  color: var(--ink);
+/* ---------- Home page: dining ---------- */
+
+.dining {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
 }
 
-/* ---------- Home page: the restaurant card and visit band ---------- */
-
-.property--open.property--sofra {
-  background-color: var(--s-green);
-  background-image:
-    radial-gradient(90% 55% at 50% 22%, rgba(245, 199, 106, 0.22), transparent 65%),
-    url("../img/sofra/pattern.svg");
-  background-size: auto, 64px 64px;
-  border: 2px solid var(--s-gold);
-  outline: 1px solid var(--s-gold);
-  outline-offset: -9px;
-  border-radius: 4px;
-  color: var(--s-cream-text);
+.dining__photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
 }
 
-.property--sofra .property__art img {
-  width: min(42%, 9rem);
+.dining__photos img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
 }
 
-.property--sofra h3 {
+.dining__photos img:first-child {
+  grid-column: 1 / -1;
+  aspect-ratio: 16 / 10;
+}
+
+.dining__words {
+  align-self: center;
+  max-width: 40rem;
+  padding: clamp(3.5rem, 8vw, 7rem) clamp(1.25rem, 6vw, 7rem);
+}
+
+.dining h2 {
   font-family: var(--s-display);
-  font-weight: 700;
-  letter-spacing: 0.04em;
+  font-weight: 500;
+  font-size: clamp(3.4rem, 7vw, 6.5rem);
+  line-height: 1;
   color: var(--s-gold-light);
 }
 
-.property--sofra h3 small {
+.dining h2 span {
   display: block;
-  margin-top: 0.4rem;
-  font-size: 0.42em;
-  font-weight: 500;
-  letter-spacing: 0.3em;
+  margin-top: 0.9rem;
+  font-size: clamp(1.1rem, 1.7vw, 1.45rem);
+  letter-spacing: 0.08em;
   color: var(--s-cream-text);
 }
 
-.property--sofra p {
+.dining p {
+  margin-block: 1.75rem 2.5rem;
   font-family: var(--s-serif);
-  font-size: 1.15rem;
-  color: var(--s-cream-soft);
+  font-size: clamp(1.25rem, 1.7vw, 1.5rem);
+  line-height: 1.5;
 }
 
-.property--sofra:hover .property__cta {
-  background: var(--s-gold-light);
+@media (max-width: 900px) {
+  .dining {
+    grid-template-columns: 1fr;
+  }
 }
 
-.property--sofra .orn {
-  width: 48px;
-  height: 48px;
+/* ---------- Reservation bar on the restaurant page ---------- */
+
+.s-reserve {
+  padding-block: 0 clamp(3rem, 6vw, 5rem);
 }
 
-.s-visit--home .visit__intro .actions {
-  margin-top: 2rem;
+.s-reserve .reserve {
+  border: 1px solid var(--s-gold);
+  background: var(--s-parchment);
+  color: var(--s-brown);
+}
+
+.s-reserve .reserve__field {
+  border-color: var(--s-parchment-edge);
+}
+
+.s-reserve .reserve__field label {
+  color: var(--s-brown-soft);
+}
+
+.s-visit .actions {
+  margin-top: 2.25rem;
+}
+
+.hotels--teaser .hotels__head {
+  margin-bottom: 0;
+}
+
+.hotels--teaser .btn {
+  margin-top: 1.75rem;
+}
+
+.hotels--teaser .btn:hover {
+  background: var(--on-lagoon);
+  color: var(--ink);
 }
 
 .s-visit h2.s-section-title {
   font-size: clamp(2rem, 4.5vw, 3.2rem);
-}
-
-.s-visit.visit::before {
-  background: radial-gradient(closest-side, rgba(245, 199, 106, 0.12), transparent);
 }
 
 @media (max-width: 640px) {
