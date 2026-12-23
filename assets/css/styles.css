@@ -1,34 +1,35 @@
 /* ==========================================================================
-   Viento: brand styles (home page, hotels, header, reservation bar, footer)
-   Viento is Spanish for wind. The wind is the silk in the hero; everything
-   around it stays quiet: wide space, few words, champagne used sparingly.
+   Viento: brand styles (home page, hotels, header, table request, footer)
+   Viento is Spanish for wind. The idea: a window left open to the sea.
+   The curtain in the hero is the only thing that moves. Sofrá is the open
+   window; the four hotels are windows with their curtains still drawn.
    The restaurant's own look lives in sofra.css.
    ========================================================================== */
 
 :root {
-  --lagoon: #0d252d;        /* deep surfaces */
-  --lagoon-2: #17363f;
-  --pearl: #f1f4f2;         /* page */
-  --mist: #dbe3e1;          /* hairlines on pearl */
-  --ink: #12262c;
-  --ink-soft: #4a5d62;
-  --champagne: #d2b57e;     /* metal, on dark only */
-  --champagne-light: #e6d0a3;
-  --on-lagoon: #edf1ee;
-  --on-lagoon-soft: #a9bbbc;
+  --deep: #12303a;          /* sea at dusk: text, buttons, footer */
+  --deep-2: #1d4450;
+  --linen: #f8f9f8;         /* page */
+  --mist: #d9e0e2;          /* hairlines */
+  --ink: var(--deep);
+  --ink-soft: #4b6068;
+  --sky: #b7c4d2;
+  --glow: #f3e3d5;          /* light at the horizon */
+  --on-deep: #eef2f1;
+  --on-deep-soft: #a9bcc2;
 
   --font-display: "Marcellus", "Trajan Pro", Georgia, serif;
   --font-body: "Hanken Grotesk", "Avenir Next", system-ui, sans-serif; /* includes Vietnamese letters */
 
   --small: 0.9rem;
   --body: 1rem;
-  --large: clamp(1.1rem, 1.4vw, 1.2rem);
-  --title: clamp(2.3rem, 4.6vw, 4.1rem);
+  --large: clamp(1.1rem, 1.4vw, 1.25rem);
+  --title: clamp(2.4rem, 5.4vw, 5rem);
 
   --gutter: clamp(1.25rem, 4.5vw, 4.5rem);
   --max: 90rem;
   --header-h: 5.25rem;
-  --space: clamp(5rem, 11vw, 10rem);
+  --space: clamp(6rem, 14vw, 13rem);
 }
 
 *,
@@ -45,7 +46,7 @@ html {
 
 body {
   margin: 0;
-  background: var(--pearl);
+  background: var(--linen);
   color: var(--ink);
   font: 400 var(--body) / 1.65 var(--font-body);
   -webkit-font-smoothing: antialiased;
@@ -99,7 +100,7 @@ a {
   top: -5rem;
   z-index: 100;
   padding: 0.7rem 1.1rem;
-  background: var(--pearl);
+  background: var(--linen);
   color: var(--ink);
 }
 
@@ -134,22 +135,13 @@ a {
   transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
 
-.btn--champagne {
-  background: var(--champagne);
-  color: var(--ink);
-}
-
-.btn--champagne:hover {
-  background: var(--champagne-light);
-}
-
 .btn--ink {
   background: var(--ink);
-  color: var(--pearl);
+  color: var(--linen);
 }
 
 .btn--ink:hover {
-  background: var(--lagoon-2);
+  background: var(--deep-2);
 }
 
 .btn--line {
@@ -159,7 +151,17 @@ a {
 .btn--line:hover {
   background: var(--ink);
   border-color: var(--ink);
-  color: var(--pearl);
+  color: var(--linen);
+}
+
+.btn--light {
+  border-color: currentColor;
+}
+
+.btn--light:hover {
+  background: var(--on-deep);
+  border-color: var(--on-deep);
+  color: var(--ink);
 }
 
 .actions {
@@ -181,8 +183,8 @@ a {
   top: 0;
   z-index: 50;
   height: var(--header-h);
-  background: var(--lagoon);
-  color: var(--on-lagoon);
+  background: var(--linen);
+  color: var(--ink);
   transition: background-color 0.4s ease;
 }
 
@@ -193,6 +195,15 @@ a {
 
 .site-header--clear:not(.is-scrolled):not(.is-open) {
   background: transparent;
+}
+
+/* The hero already says Viento, so the small one waits until the page moves */
+.site-header .brand {
+  transition: opacity 0.4s ease;
+}
+
+.site-header--clear:not(.is-scrolled):not(.is-open) .brand:not(:focus-visible) {
+  opacity: 0;
 }
 
 .site-header__inner {
@@ -242,12 +253,13 @@ a {
   justify-self: end;
   min-height: 2.75rem;
   padding: 0.55rem 1.4rem;
-  border-color: rgba(237, 241, 238, 0.45);
+  border-color: currentColor;
 }
 
 .header-cta:hover {
-  background: var(--on-lagoon);
-  color: var(--ink);
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--linen);
 }
 
 .nav-toggle {
@@ -289,7 +301,7 @@ a {
     height: calc(100svh - var(--header-h));
     padding: 2rem var(--gutter);
     overflow-y: auto;
-    background: var(--lagoon);
+    background: var(--linen);
   }
 
   .site-nav.is-open {
@@ -315,216 +327,173 @@ a {
   }
 }
 
-/* ---------- Hero: silk in the wind ---------- */
+/* ---------- Hero: a window open to the sea ---------- */
 
 .hero {
   position: relative;
   isolation: isolate;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  min-height: 100svh;
-  padding-top: calc(var(--header-h) + 2rem);
-  background: var(--lagoon) url("../img/silk.jpg") center / cover;
-  color: var(--on-lagoon);
-}
-
-.hero__silk {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  transition: opacity 1.2s ease;
-}
-
-.hero__silk.is-live {
-  opacity: 1;
-}
-
-/* Keeps the header and the words readable over bright folds */
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
+  min-height: max(34rem, calc(100svh - 7rem));
+  padding-top: var(--header-h);
   background:
-    linear-gradient(to bottom, rgba(6, 24, 30, 0.82), rgba(6, 24, 30, 0.6) 8%, rgba(6, 24, 30, 0) 26%),
-    linear-gradient(to top, rgba(6, 24, 30, 0.8), rgba(6, 24, 30, 0.62) 36%, rgba(6, 24, 30, 0) 66%);
-}
-
-.hero__words {
-  display: grid;
-  grid-template-columns: auto minmax(0, 24rem);
-  align-items: end;
-  justify-content: space-between;
-  gap: 1.5rem 4rem;
-  padding-bottom: clamp(2.5rem, 6vh, 4.5rem);
+    linear-gradient(to top, rgba(248, 249, 248, 0.42), rgba(248, 249, 248, 0) 45%),
+    var(--sky) url("../img/sea.jpg") 50% 60% / cover;
 }
 
 .hero h1 {
-  margin-left: -0.03em;
-  font-size: clamp(5.6rem, 21vw, 21rem);
-  line-height: 0.8;
+  margin: auto 0;
+  padding-bottom: 14vh;
+  font-size: clamp(5rem, 23vw, 25rem);
+  line-height: 1;
   letter-spacing: -0.02em;
+  text-align: center;
 }
 
-.definition {
+/* The cloth hangs in front of the name, behind the small print */
+.hero__curtain {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hero__meaning {
+  position: absolute;
+  right: max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter)));
+  bottom: clamp(2rem, 5vh, 3.5rem);
+  max-width: 21rem;
+  padding-right: clamp(0rem, 7vw, 7rem);
+  box-sizing: content-box;
   font-size: var(--large);
   line-height: 1.5;
 }
 
-.definition dfn {
-  display: block;
-  margin-bottom: 0.35rem;
-  color: var(--champagne-light);
-  font-style: normal;
-}
+@media (max-width: 760px) {
+  .hero h1 {
+    padding-bottom: 24vh;
+  }
 
-@media (max-width: 1000px) {
-  .hero__words {
-    grid-template-columns: minmax(0, 30rem);
-    justify-content: start;
+  .hero__meaning {
+    right: auto;
+    left: var(--gutter);
+    max-width: 17rem;
+    padding: 0;
   }
 }
 
-/* ---------- Reservation bar ---------- */
+/* ---------- Table request, written as a sentence ---------- */
 
 .reserve {
-  display: grid;
-  grid-template-columns: 1.7fr 1.2fr 1fr 1fr auto;
-  background: var(--pearl);
-  color: var(--ink);
-}
-
-.reserve__field {
-  position: relative;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 0.15rem;
-  min-width: 0;
-  padding: 1.1rem 1.5rem;
-  border-right: 1px solid var(--mist);
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 2.5rem;
+  min-height: 7rem;
+  padding-block: 1.5rem;
 }
 
-.reserve__field label {
-  color: var(--ink-soft);
-  font-size: var(--small);
-  line-height: 1.3;
+.reserve__sentence {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2vw, 1.75rem);
+  line-height: 2;
 }
 
-.reserve__field select,
-.reserve__field input {
-  width: 100%;
-  min-width: 0;
-  height: 2rem;
-  padding: 0;
+.reserve__sentence select,
+.reserve__sentence input {
+  height: 2.75rem;
+  margin: 0 0.15rem;
+  padding: 0 0.15rem;
   border: 0;
+  border-bottom: 1px solid currentColor;
   border-radius: 0;
   background: none;
-  color: var(--ink);
-  font: 400 1.05rem / 1.4 var(--font-body);
+  color: inherit;
+  font: inherit;
+  line-height: 1.3;
+  cursor: pointer;
 }
 
-.reserve__field select {
+.reserve__sentence select {
   appearance: none;
-  padding-right: 1.25rem;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%2312262c' stroke-width='1.3'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") right center / 0.7rem no-repeat;
-  text-overflow: ellipsis;
+  padding-right: 1.4rem;
 }
 
-.reserve__field:focus-within {
-  box-shadow: inset 0 -2px 0 var(--ink);
+/* Keeps "on" and "at" beside their fields */
+.reserve__part {
+  white-space: nowrap;
 }
 
-.reserve__field :focus-visible {
-  outline: none;
+/* Small open arrow drawn beside each list */
+.reserve__pick {
+  position: relative;
+  display: inline-block;
 }
 
-.reserve .btn {
-  height: 100%;
-  min-height: 4.5rem;
-  padding-inline: 2.4rem;
+.reserve__pick::after {
+  content: "";
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  width: 0.45rem;
+  height: 0.45rem;
+  margin-top: -0.4rem;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  transform: rotate(45deg);
+  pointer-events: none;
 }
 
-@media (max-width: 1000px) {
+.reserve__sentence option {
+  background: var(--linen);
+  color: var(--ink);
+}
+
+@media (max-width: 760px) {
   .reserve {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .reserve__field {
-    border-bottom: 1px solid var(--mist);
-  }
-
-  .reserve__field:nth-of-type(even) {
-    border-right: 0;
+    padding-block: 2rem 2.25rem;
   }
 
   .reserve .btn {
-    grid-column: 1 / -1;
-    min-height: 3.75rem;
-  }
-}
-
-@media (max-width: 480px) {
-  .reserve__field {
-    padding: 0.85rem 1rem;
-  }
-
-  .reserve__field select,
-  .reserve__field input {
-    font-size: 1rem;
+    width: 100%;
   }
 }
 
 /* ---------- Story ---------- */
 
 .story {
-  position: relative;
-  overflow: hidden;
-  padding-block: var(--space) 0;
-}
-
-.story__wind {
-  width: 100%;
-  height: clamp(11rem, 22vw, 20rem);
-  fill: none;
-  stroke: #c3cfcd;
-  stroke-width: 1;
+  padding-block: calc(var(--space) * 0.85) var(--space);
+  border-top: 1px solid var(--mist);
 }
 
 .story h2 {
-  max-width: 19em;
-  font-size: clamp(2rem, 4.4vw, 4.1rem);
-  line-height: 1.22;
+  max-width: 17em;
+  font-size: var(--title);
+  line-height: 1.18;
 }
 
 .story__text {
-  display: grid;
-  justify-items: start;
-  gap: 1.75rem;
   max-width: 34rem;
-  margin: clamp(2.5rem, 5vw, 4.5rem) 0 0 auto;
+  margin: clamp(2.5rem, 6vw, 5.5rem) 0 0 auto;
   color: var(--ink-soft);
   font-size: var(--large);
 }
 
-/* ---------- Hotels, locked ---------- */
+/* ---------- Hotels: curtains drawn ---------- */
 
 .hotels {
-  padding-block: var(--space);
-  background: var(--lagoon);
-  color: var(--on-lagoon);
+  padding-top: var(--space);
 }
 
 .hotels__head {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
   align-items: end;
-  gap: 1.5rem 4rem;
-  margin-bottom: clamp(2.5rem, 6vw, 5rem);
+  gap: 1.75rem 4rem;
+  margin-bottom: clamp(3rem, 7vw, 6.5rem);
 }
 
 .hotels__head h2 {
@@ -532,68 +501,72 @@ a {
 }
 
 .hotels__head p {
-  max-width: 30rem;
-  color: var(--on-lagoon-soft);
+  max-width: 26rem;
+  color: var(--ink-soft);
   font-size: var(--large);
 }
 
 .hotels__row {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-block: 1px solid rgba(169, 187, 188, 0.25);
 }
 
 .hotel {
   position: relative;
-  display: flex;
-  flex-direction: column;
-  min-height: clamp(22rem, 36vw, 34rem);
-  padding: 1.75rem clamp(1rem, 1.8vw, 2rem) 2rem;
-  transition: background-color 0.5s ease;
 }
 
-.hotel + .hotel {
-  border-left: 1px solid rgba(169, 187, 188, 0.25);
+.hotel__window {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 9 / 14;
+  background: var(--mist);
 }
 
-.hotel:hover,
-.hotel:focus-within {
-  background: var(--lagoon-2);
-}
-
-.hotel > .lock-icon {
-  width: 1.35rem;
-  height: 1.35rem;
-  color: var(--champagne);
-}
-
-.hotel__drawing {
-  flex: 1;
+.hotel__window img {
   width: 100%;
-  min-height: 0;
-  margin-block: 1.5rem;
-  object-fit: contain;
-  object-position: center bottom;
-  opacity: 0.7;
-  transition: opacity 0.5s ease;
+  height: 100%;
+  object-fit: cover;
+  transition: filter 0.9s ease;
 }
 
-.hotel:hover .hotel__drawing,
-.hotel:focus-within .hotel__drawing {
-  opacity: 1;
+.hotel:hover img,
+.hotel:focus-within img {
+  filter: brightness(1.1) contrast(1.04);
+}
+
+.hotel__words {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: 0.35rem 1rem;
+  padding: 1.5rem clamp(1rem, 2vw, 2rem) clamp(3rem, 6vw, 5.5rem);
+}
+
+.hotel:first-child .hotel__words {
+  padding-left: var(--gutter);
+}
+
+.hotel:last-child .hotel__words {
+  padding-right: var(--gutter);
 }
 
 .hotel h3 {
-  font-size: 1.6rem;
-  margin-bottom: 0.4rem;
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
 }
 
 .hotel p {
-  color: var(--on-lagoon-soft);
+  grid-column: 1 / -1;
+  color: var(--ink-soft);
   font-size: var(--small);
 }
 
-/* The name is the button; its ::after covers the whole panel */
+.hotel .lock-icon {
+  width: 1.35rem;
+  height: 1.35rem;
+  margin-top: 0.2rem;
+}
+
+/* The name is the button; its ::after covers the whole window */
 .hotel__trigger {
   padding: 0;
   border: 0;
@@ -615,8 +588,8 @@ a {
 }
 
 .hotel__trigger:focus-visible::after {
-  outline: 2px solid var(--champagne);
-  outline-offset: -4px;
+  outline: 2px solid var(--ink);
+  outline-offset: -5px;
 }
 
 @media (max-width: 900px) {
@@ -628,28 +601,49 @@ a {
     grid-template-columns: 1fr 1fr;
   }
 
-  .hotel {
-    min-height: 19rem;
+  .hotel__window {
+    aspect-ratio: 4 / 5;
   }
 
-  .hotel:nth-child(3) {
-    border-left: 0;
-  }
-
-  .hotel:nth-child(n + 3) {
-    border-top: 1px solid rgba(169, 187, 188, 0.25);
-  }
-}
-
-@media (max-width: 480px) {
-  .hotel {
-    min-height: 16.5rem;
-    padding: 1.1rem 0.9rem 1.25rem;
+  .hotel__words {
+    padding: 1rem 1rem 2.5rem;
+    column-gap: 0.5rem;
   }
 
   .hotel h3 {
-    font-size: 1.3rem;
+    font-size: 1.25rem;
   }
+
+  .hotel .lock-icon {
+    width: 1.15rem;
+    height: 1.15rem;
+  }
+
+  .hotel:nth-child(odd) .hotel__words {
+    padding-left: var(--gutter);
+  }
+
+  .hotel:last-child .hotel__words {
+    padding-right: 1rem;
+  }
+}
+
+/* Invitation on the restaurant page */
+.hotels--teaser {
+  padding-block: calc(var(--space) * 0.8);
+  background: var(--sky) url("../img/sea.jpg") 50% 45% / cover;
+}
+
+.hotels--teaser .hotels__head {
+  margin-bottom: 0;
+}
+
+.hotels--teaser .hotels__head p {
+  color: var(--ink);
+}
+
+.hotels--teaser .btn {
+  margin-top: 1.75rem;
 }
 
 /* ---------- Facts and map (shared with the restaurant page) ---------- */
@@ -715,12 +709,12 @@ a {
   padding: clamp(1.75rem, 5vw, 3rem);
   border: 0;
   border-radius: 1px;
-  background: var(--pearl);
+  background: var(--linen);
   color: var(--ink);
 }
 
 .dialog::backdrop {
-  background: rgba(8, 24, 30, 0.72);
+  background: rgba(18, 48, 58, 0.6);
 }
 
 .dialog[open] {
@@ -734,7 +728,40 @@ a {
   }
 }
 
-.dialog > .lock-icon {
+/* Locked hotel: its window beside the words */
+.dialog--window {
+  width: min(92vw, 52rem);
+  padding: 0;
+}
+
+.dialog--window[open] {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+}
+
+.dialog__window {
+  width: 100%;
+  height: 100%;
+  max-height: 92svh;
+  object-fit: cover;
+}
+
+.dialog__words {
+  align-self: center;
+  padding: clamp(1.75rem, 5vw, 3.5rem);
+}
+
+@media (max-width: 640px) {
+  .dialog--window[open] {
+    grid-template-columns: 1fr;
+  }
+
+  .dialog__window {
+    height: 11rem;
+  }
+}
+
+.dialog .lock-icon {
   width: 1.75rem;
   height: 1.75rem;
   margin-bottom: 1.25rem;
@@ -742,7 +769,7 @@ a {
 
 .dialog h2 {
   margin-bottom: 0.9rem;
-  font-size: 1.9rem;
+  font-size: clamp(1.8rem, 3.4vw, 2.4rem);
 }
 
 .dialog p {
@@ -781,27 +808,28 @@ a {
 
 .site-footer {
   padding-block: clamp(3.5rem, 7vw, 6rem) 2rem;
-  background: #081a20;
-  color: var(--on-lagoon-soft);
+  background: var(--deep);
+  color: var(--on-deep-soft);
 }
 
 .site-footer__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 2.4fr) minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
   gap: 2.5rem clamp(2rem, 5vw, 5rem);
 }
 
 .site-footer .brand {
   display: inline-block;
   margin-bottom: 1.1rem;
-  color: var(--on-lagoon);
-  font-size: clamp(3rem, 6vw, 5rem);
-  letter-spacing: 0;
+  color: var(--on-deep);
+  font-size: clamp(4rem, 11vw, 10rem);
+  letter-spacing: -0.02em;
 }
 
 .site-footer h2 {
   margin-bottom: 0.9rem;
-  color: var(--on-lagoon);
+  color: var(--on-deep);
   font-size: 1.25rem;
 }
 
@@ -818,7 +846,7 @@ a {
 }
 
 .site-footer li a:hover {
-  color: var(--on-lagoon);
+  color: var(--on-deep);
   text-decoration: underline;
   text-underline-offset: 0.25em;
 }

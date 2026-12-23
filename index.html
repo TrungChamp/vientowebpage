@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Viento | Hotels and dining, named for the wind</title>
   <meta name="description" content="Viento is Spanish for wind. Dine at Sofrá Halal Restaurant in Sunset Town, Phú Quốc, while our four hotels take shape.">
-  <meta name="theme-color" content="#0d252d">
+  <meta name="theme-color" content="#b7c4d2">
   <meta property="og:title" content="Viento">
   <meta property="og:description" content="Spanish for wind. One restaurant now open in Phú Quốc, and four hotels taking shape.">
   <meta property="og:type" content="website">
@@ -35,123 +35,117 @@
   </header>
 
   <main id="main">
-    <!-- Hero: the wind, as silk -->
+    <!-- Hero: a window open to the sea. The curtain is drawn by curtain.js -->
     <section class="hero" aria-labelledby="hero-title">
-      <canvas class="hero__silk" data-silk aria-hidden="true"></canvas>
-      <div class="wrap">
-        <div class="hero__words">
-          <h1 id="hero-title">Viento</h1>
-          <p class="definition"><dfn lang="es">viento, noun</dfn> Spanish for wind. A restaurant on the island of Phú Quốc, and four hotels on their way.</p>
-        </div>
-        <form class="reserve" id="reserve" data-reserve action="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" aria-label="Reserve a table">
-          <div class="reserve__field">
-            <label for="r-place">Where</label>
-            <select id="r-place" name="place">
-              <option value="sofra">Sofrá, Phú Quốc</option>
-              <!-- Enable an option when its hotel opens -->
-              <option disabled>Viento hotels (not open yet)</option>
-            </select>
-          </div>
-          <div class="reserve__field">
-            <label for="r-date">Date</label>
-            <input id="r-date" name="date" type="date" required>
-          </div>
-          <div class="reserve__field">
-            <label for="r-time">Time</label>
-            <input id="r-time" name="time" type="time" value="19:00" step="900" required>
-          </div>
-          <div class="reserve__field">
-            <label for="r-guests">Guests</label>
-            <select id="r-guests" name="guests">
-              <option value="1">1 guest</option>
-              <option value="2" selected>2 guests</option>
-              <option value="3">3 guests</option>
-              <option value="4">4 guests</option>
-              <option value="5">5 guests</option>
-              <option value="6">6 guests</option>
-              <option value="7">7 guests</option>
-              <option value="8">8 guests</option>
-              <option value="more than 8">More than 8</option>
-            </select>
-          </div>
-          <button class="btn btn--champagne" type="submit">Request a table</button>
-        </form>
-      </div>
+      <h1 id="hero-title">Viento</h1>
+      <canvas class="hero__curtain" data-curtain aria-hidden="true"></canvas>
+      <p class="hero__meaning"><span lang="es">Viento</span> is Spanish for wind. A restaurant on Phú Quốc island, and four hotels on their way.</p>
     </section>
+
+    <!-- Table request -->
+    <div class="wrap">
+        <form class="reserve" id="reserve" data-reserve action="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" aria-label="Reserve a table at Sofrá">
+          <p class="reserve__sentence">
+            A table at Sofrá for
+            <label class="visually-hidden" for="r-guests">Guests</label>
+            <span class="reserve__pick"><select id="r-guests" name="guests">
+              <option>1 guest</option>
+              <option selected>2 guests</option>
+              <option>3 guests</option>
+              <option>4 guests</option>
+              <option>5 guests</option>
+              <option>6 guests</option>
+              <option>7 guests</option>
+              <option>8 guests</option>
+              <option>9+ guests</option>
+            </select></span>
+            <span class="reserve__part">on <label class="visually-hidden" for="r-date">Date</label><input id="r-date" name="date" type="date" required></span>
+            <span class="reserve__part">at <label class="visually-hidden" for="r-time">Time</label><input id="r-time" name="time" type="time" value="19:00" step="900" required></span>
+          </p>
+          <button class="btn btn--ink" type="submit">Request a table</button>
+        </form>
+    </div>
 
     <!-- Story -->
     <section class="story" id="story" aria-labelledby="story-title">
       <div class="wrap">
         <h2 id="story-title">The sea breeze that arrives at the end of a hot day, and keeps everyone at the table a little longer.</h2>
-        <div class="story__text">
-          <p>That is the wind we are named for, and the feeling we want every Viento place to have. We are opening them one at a time. Our restaurant, Sofrá, came first. Four hotels follow.</p>
-        </div>
+        <p class="story__text">That is the wind we are named for, and the feeling we want every Viento place to have. We are opening them one at a time. Our restaurant, Sofrá, came first. Four hotels follow.</p>
       </div>
-      <svg class="story__wind" viewBox="0 380 1440 400" preserveAspectRatio="none" aria-hidden="true">
-        <path vector-effect="non-scaling-stroke" d="M-20 520C240 430 420 640 760 560S1180 330 1460 420"/>
-        <path vector-effect="non-scaling-stroke" d="M-20 570C260 470 440 690 780 590S1200 380 1460 450"/>
-        <path vector-effect="non-scaling-stroke" d="M-20 625C280 520 470 735 800 625S1220 430 1460 485"/>
-        <path vector-effect="non-scaling-stroke" d="M-20 685C300 580 500 775 820 665S1240 490 1460 525"/>
-      </svg>
     </section>
 
-    <!-- Restaurant: open -->
+    <!-- Restaurant: the open window -->
     <section class="dining sofra-dark" id="restaurant" aria-labelledby="dining-title">
-      <div class="dining__photos">
-        <img src="assets/img/menu/combo-royal.jpg" alt="Royal Sofra Feast platter with kebabs, wings, fries, dips and bread" width="912" height="632" loading="lazy">
-        <img src="assets/img/menu/cacik.jpg" alt="Cacik yogurt and cucumber dip with dill and olive oil" width="1000" height="477" loading="lazy">
-        <img src="assets/img/menu/wings.jpg" alt="Grilled chicken wings with lemon and lettuce" width="780" height="508" loading="lazy">
-      </div>
-      <div class="dining__words">
-        <h2 id="dining-title">Sofrá <span>Halal Restaurant</span></h2>
-        <p>Turkish halal food in Sunset Town, Phú Quốc. Kebabs from the charcoal grill, pide, mezze, and platters for the whole table.</p>
-        <div class="actions">
-          <a class="btn btn--gold" href="restaurant.html">Visit the restaurant</a>
-          <a class="btn btn--gold-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sofr%C3%A1+Halal+Restaurant+-+Sunset+Town+Phu+Quoc,+Sunset+town,+115+Sorento,+Ph%C3%BA+Qu%E1%BB%91c,+An+Giang" target="_blank" rel="noopener">Get directions</a>
+      <div class="wrap dining__grid">
+        <div class="arch-window">
+          <svg viewBox="0 0 100 112" preserveAspectRatio="none" aria-hidden="true">
+            <defs><clipPath id="arch" clipPathUnits="objectBoundingBox"><path d="M0 1V.33C0 .17 .26 .08 .5 0C.74 .08 1 .17 1 .33V1Z"/></clipPath></defs>
+            <path d="M0 112V36.96C0 19.04 26 8.96 50 0C74 8.96 100 19.04 100 36.96V112Z" vector-effect="non-scaling-stroke"/>
+          </svg>
+          <img src="assets/img/menu/combo-royal.jpg" alt="Royal Sofra Feast platter with kebabs, wings, fries, dips and bread" width="912" height="632" loading="lazy">
+        </div>
+        <div class="dining__words">
+          <h2 id="dining-title">Sofrá <span>Halal Restaurant</span></h2>
+          <p>Turkish halal food in Sunset Town, Phú Quốc. Kebabs from the charcoal grill, pide, mezze, and platters for the whole table.</p>
+          <ul class="dining__dishes">
+            <li><span>Lamb Shish Kebab</span> <span>380.000đ</span></li>
+            <li><span>Beef Pide</span> <span>265.000đ</span></li>
+            <li><span>Sofra Combo, for 2 to 3 people</span> <span>850.000đ</span></li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn--gold" href="restaurant.html">Visit the restaurant</a>
+            <a class="btn btn--gold-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sofr%C3%A1+Halal+Restaurant+-+Sunset+Town+Phu+Quoc,+Sunset+town,+115+Sorento,+Ph%C3%BA+Qu%E1%BB%91c,+An+Giang" target="_blank" rel="noopener">Get directions</a>
+          </div>
         </div>
       </div>
     </section>
 
     <!--
-      HOTELS, LOCKED
+      HOTELS, LOCKED: windows with their curtains drawn.
       To reveal a name, set data-hotel-name and edit the button text.
       To unlock a hotel when it opens, see README.md ("Unlocking a hotel").
     -->
     <section class="hotels" id="hotels" aria-labelledby="hotels-title">
-      <div class="wrap">
-        <div class="hotels__head">
-          <h2 id="hotels-title">Four hotels, still on the drawing board</h2>
-          <p>All four are under construction. Each stays locked here until the day it opens.</p>
-        </div>
-        <div class="hotels__row">
-          <article class="hotel">
-            <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="1"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg>
-            <img class="hotel__drawing" src="assets/img/hotels/hotel-tower.svg" alt="" width="320" height="240">
+      <div class="wrap hotels__head">
+        <h2 id="hotels-title">Four hotels, curtains still drawn</h2>
+        <p>All four are under construction. Each stays locked here until the day it opens.</p>
+      </div>
+      <div class="hotels__row">
+        <article class="hotel">
+          <div class="hotel__window"><img src="assets/img/windows/dawn.jpg" alt="Tall window with sheer curtains drawn, pale dawn light behind them" width="840" height="1300" loading="lazy"></div>
+          <div class="hotel__words">
             <h3><button class="hotel__trigger" type="button" data-locked data-hotel-name="" aria-haspopup="dialog">Viento Hotel<span class="visually-hidden"> one of four, locked</span></button></h3>
-            <p>Name and location to be announced</p>
-          </article>
-
-          <article class="hotel">
             <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="1"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg>
-            <img class="hotel__drawing" src="assets/img/hotels/hotel-courtyard.svg" alt="" width="320" height="240">
+            <p>Name and location to be announced</p>
+          </div>
+        </article>
+
+        <article class="hotel">
+          <div class="hotel__window"><img src="assets/img/windows/noon.jpg" alt="Tall window with sheer curtains drawn, clear midday light behind them" width="840" height="1300" loading="lazy"></div>
+          <div class="hotel__words">
             <h3><button class="hotel__trigger" type="button" data-locked data-hotel-name="" aria-haspopup="dialog">Viento Hotel<span class="visually-hidden"> two of four, locked</span></button></h3>
-            <p>Name and location to be announced</p>
-          </article>
-
-          <article class="hotel">
             <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="1"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg>
-            <img class="hotel__drawing" src="assets/img/hotels/hotel-terraces.svg" alt="" width="320" height="240">
+            <p>Name and location to be announced</p>
+          </div>
+        </article>
+
+        <article class="hotel">
+          <div class="hotel__window"><img src="assets/img/windows/dusk.jpg" alt="Tall window with sheer curtains drawn, low sunset light behind them" width="840" height="1300" loading="lazy"></div>
+          <div class="hotel__words">
             <h3><button class="hotel__trigger" type="button" data-locked data-hotel-name="" aria-haspopup="dialog">Viento Hotel<span class="visually-hidden"> three of four, locked</span></button></h3>
-            <p>Name and location to be announced</p>
-          </article>
-
-          <article class="hotel">
             <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="1"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg>
-            <img class="hotel__drawing" src="assets/img/hotels/hotel-villas.svg" alt="" width="320" height="240">
-            <h3><button class="hotel__trigger" type="button" data-locked data-hotel-name="" aria-haspopup="dialog">Viento Hotel<span class="visually-hidden"> four of four, locked</span></button></h3>
             <p>Name and location to be announced</p>
-          </article>
-        </div>
+          </div>
+        </article>
+
+        <article class="hotel">
+          <div class="hotel__window"><img src="assets/img/windows/night.jpg" alt="Tall window with sheer curtains drawn, blue night light behind them" width="840" height="1300" loading="lazy"></div>
+          <div class="hotel__words">
+            <h3><button class="hotel__trigger" type="button" data-locked data-hotel-name="" aria-haspopup="dialog">Viento Hotel<span class="visually-hidden"> four of four, locked</span></button></h3>
+            <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="1"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg>
+            <p>Name and location to be announced</p>
+          </div>
+        </article>
       </div>
     </section>
   </main>
@@ -185,13 +179,16 @@
   </footer>
 
   <!-- Shown when someone opens a locked hotel -->
-  <dialog class="dialog" id="locked-dialog" aria-labelledby="locked-title">
-    <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="1"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg>
-    <h2 id="locked-title" data-locked-title>This hotel is still under construction</h2>
-    <p>It stays locked until opening day. Follow us on Facebook to hear when reservations open.</p>
-    <div class="actions">
-      <a class="btn btn--ink" href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Follow on Facebook</a>
-      <button class="btn btn--line" type="button" data-close>Close</button>
+  <dialog class="dialog dialog--window" id="locked-dialog" aria-labelledby="locked-title">
+    <img class="dialog__window" src="assets/img/windows/dawn.jpg" alt="" width="840" height="1300" data-locked-window>
+    <div class="dialog__words">
+      <svg class="lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="1"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg>
+      <h2 id="locked-title" data-locked-title>This hotel is still under construction</h2>
+      <p>It stays locked until opening day. Follow us on Facebook to hear when reservations open.</p>
+      <div class="actions">
+        <a class="btn btn--ink" href="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" rel="noopener">Follow on Facebook</a>
+        <button class="btn btn--line" type="button" data-close>Close</button>
+      </div>
     </div>
   </dialog>
 
@@ -209,6 +206,6 @@
   </dialog>
 
   <script src="assets/js/main.js" defer></script>
-  <script src="assets/js/silk.js" defer></script>
+  <script src="assets/js/curtain.js" defer></script>
 </body>
 </html>

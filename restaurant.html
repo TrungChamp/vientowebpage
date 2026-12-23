@@ -80,44 +80,30 @@
         </div>
       </div>
 
-      <div class="s-seal" aria-label="Halal"><span lang="ar">حلال</span><span>Halal</span></div>
       <div class="sofra-skyline" aria-hidden="true"></div>
     </section>
 
     <!-- Reservation bar -->
     <div class="s-reserve sofra-dark">
       <div class="wrap">
-        <form class="reserve" id="reserve" data-reserve action="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" aria-label="Reserve a table">
-          <div class="reserve__field">
-            <label for="r-place">Where</label>
-            <select id="r-place" name="place">
-              <option value="sofra">Sofrá, Phú Quốc</option>
-              <!-- Enable an option when its hotel opens -->
-              <option disabled>Viento hotels (not open yet)</option>
-            </select>
-          </div>
-          <div class="reserve__field">
-            <label for="r-date">Date</label>
-            <input id="r-date" name="date" type="date" required>
-          </div>
-          <div class="reserve__field">
-            <label for="r-time">Time</label>
-            <input id="r-time" name="time" type="time" value="19:00" step="900" required>
-          </div>
-          <div class="reserve__field">
-            <label for="r-guests">Guests</label>
-            <select id="r-guests" name="guests">
-              <option value="1">1 guest</option>
-              <option value="2" selected>2 guests</option>
-              <option value="3">3 guests</option>
-              <option value="4">4 guests</option>
-              <option value="5">5 guests</option>
-              <option value="6">6 guests</option>
-              <option value="7">7 guests</option>
-              <option value="8">8 guests</option>
-              <option value="more than 8">More than 8</option>
-            </select>
-          </div>
+        <form class="reserve" id="reserve" data-reserve action="https://www.facebook.com/share/1FUJtk5Huh/" target="_blank" aria-label="Reserve a table at Sofrá">
+          <p class="reserve__sentence">
+            A table at Sofrá for
+            <label class="visually-hidden" for="r-guests">Guests</label>
+            <span class="reserve__pick"><select id="r-guests" name="guests">
+              <option>1 guest</option>
+              <option selected>2 guests</option>
+              <option>3 guests</option>
+              <option>4 guests</option>
+              <option>5 guests</option>
+              <option>6 guests</option>
+              <option>7 guests</option>
+              <option>8 guests</option>
+              <option>9+ guests</option>
+            </select></span>
+            <span class="reserve__part">on <label class="visually-hidden" for="r-date">Date</label><input id="r-date" name="date" type="date" required></span>
+            <span class="reserve__part">at <label class="visually-hidden" for="r-time">Time</label><input id="r-time" name="time" type="time" value="19:00" step="900" required></span>
+          </p>
           <button class="btn btn--gold" type="submit">Request a table</button>
         </form>
       </div>
@@ -130,7 +116,7 @@
       <div class="wrap s-about__grid">
         <div>
           <h2 id="about-title">About Sofrá</h2>
-          <div class="s-divider" aria-hidden="true"><span></span></div>
+          <div class="s-seal" role="img" aria-label="Halal"><span lang="ar">حلال</span><span>Halal</span></div>
         </div>
         <div class="s-about__text">
           <p>Sofrá cooks Turkish halal food in Sunset Town, on the south of Phú Quốc. Shish kebabs of chicken, beef and lamb come off the charcoal grill, pide comes out of the oven, and there's hummus and cacik to share.</p>
@@ -151,10 +137,11 @@
         </div>
 
         <!-- EDIT: each dish is one <li class="s-item">. Copy a block to add a dish. -->
-        <div class="s-menu__grid">
-          <article class="s-panel sofra-parchment" aria-labelledby="cat-starters">
-            <span class="orn orn--tl" aria-hidden="true"></span><span class="orn orn--tr" aria-hidden="true"></span>
-            <span class="orn orn--bl" aria-hidden="true"></span><span class="orn orn--br" aria-hidden="true"></span>
+        <div class="s-menu__grid sofra-parchment">
+          <span class="orn orn--tl" aria-hidden="true"></span><span class="orn orn--tr" aria-hidden="true"></span>
+          <span class="orn orn--bl" aria-hidden="true"></span><span class="orn orn--br" aria-hidden="true"></span>
+
+          <article class="s-course" aria-labelledby="cat-starters">
             <header class="s-banner"><span class="s-banner__inner">
               <h3 id="cat-starters">Starters &amp; Sides</h3>
               <p lang="vi">Món khai vị &amp; món ăn kèm</p>
@@ -191,9 +178,7 @@
             </ul>
           </article>
 
-          <article class="s-panel sofra-parchment" aria-labelledby="cat-grill">
-            <span class="orn orn--tl" aria-hidden="true"></span><span class="orn orn--tr" aria-hidden="true"></span>
-            <span class="orn orn--bl" aria-hidden="true"></span><span class="orn orn--br" aria-hidden="true"></span>
+          <article class="s-course" aria-labelledby="cat-grill">
             <header class="s-banner"><span class="s-banner__inner">
               <h3 id="cat-grill">Charcoal Grill</h3>
               <p lang="vi">Món nướng than hoa</p>
@@ -232,9 +217,7 @@
             </ul>
           </article>
 
-          <article class="s-panel sofra-parchment" aria-labelledby="cat-pide">
-            <span class="orn orn--tl" aria-hidden="true"></span><span class="orn orn--tr" aria-hidden="true"></span>
-            <span class="orn orn--bl" aria-hidden="true"></span><span class="orn orn--br" aria-hidden="true"></span>
+          <article class="s-course" aria-labelledby="cat-pide">
             <header class="s-banner"><span class="s-banner__inner">
               <h3 id="cat-pide">Turkish Pide</h3>
               <p lang="vi">Bánh Pide Thổ Nhĩ Kỳ</p>
@@ -267,9 +250,7 @@
             </ul>
           </article>
 
-          <article class="s-panel sofra-parchment" aria-labelledby="cat-combos">
-            <span class="orn orn--tl" aria-hidden="true"></span><span class="orn orn--tr" aria-hidden="true"></span>
-            <span class="orn orn--bl" aria-hidden="true"></span><span class="orn orn--br" aria-hidden="true"></span>
+          <article class="s-course" aria-labelledby="cat-combos">
             <header class="s-banner"><span class="s-banner__inner">
               <h3 id="cat-combos">Sharing Combos</h3>
               <p lang="vi">Combo dành cho nhóm</p>
@@ -277,18 +258,24 @@
             <ul class="s-items">
               <li class="s-item s-item--feature">
                 <img class="s-photo" src="assets/img/menu/combo-sofra.jpg" alt="Sofra Combo platter with kebabs, fries, dips and bread" width="872" height="656" loading="lazy" decoding="async">
-                <h4>Sofra Combo <small>For 2–3 people · 2–3 người</small></h4>
+                <h4>Sofra Combo</h4>
                 <span class="s-price">850.000đ</span>
+                <p>For 2–3 people</p>
+                <p lang="vi">2–3 người</p>
               </li>
               <li class="s-item s-item--feature">
                 <img class="s-photo" src="assets/img/menu/combo-mediterranean.jpg" alt="Mediterranean Feast platter with skewers, fries, dips and bread" width="940" height="616" loading="lazy" decoding="async">
-                <h4>Mediterranean Feast <small>For 4–5 people · 4–5 người</small></h4>
+                <h4>Mediterranean Feast</h4>
                 <span class="s-price">1.520.000đ</span>
+                <p>For 4–5 people</p>
+                <p lang="vi">4–5 người</p>
               </li>
               <li class="s-item s-item--feature">
                 <img class="s-photo" src="assets/img/menu/combo-royal.jpg" alt="Royal Sofra Feast platter with kebabs, wings, fries, dips and bread" width="912" height="632" loading="lazy" decoding="async">
-                <h4>Royal Sofra Feast <small>For 6–8 people · 6–8 người</small></h4>
+                <h4>Royal Sofra Feast</h4>
                 <span class="s-price">2.480.000đ</span>
+                <p>For 6–8 people</p>
+                <p lang="vi">6–8 người</p>
               </li>
             </ul>
           </article>
@@ -351,7 +338,7 @@
         <h2 id="teaser-title">One day, you will stay the night</h2>
         <div>
           <p>Four Viento hotels are under construction. Each stays locked until the day it opens.</p>
-          <a class="btn btn--line" href="index.html#hotels">See the hotels</a>
+          <a class="btn btn--ink" href="index.html#hotels">See the hotels</a>
         </div>
       </div>
     </section>

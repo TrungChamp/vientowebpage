@@ -54,6 +54,8 @@
       var name = button.getAttribute("data-hotel-name");
       locked.querySelector("[data-locked-title]").textContent =
         (name || "This hotel") + " is still under construction";
+      var view = button.closest(".hotel").querySelector("img");
+      locked.querySelector("[data-locked-window]").src = view.getAttribute("src");
       locked.showModal();
     });
   });
@@ -66,8 +68,14 @@
     var message = reserve.querySelector("textarea");
     var status = reserve.querySelector("[data-status]");
 
-    var now = new Date();
-    date.min = [now.getFullYear(), ("0" + (now.getMonth() + 1)).slice(-2), ("0" + now.getDate()).slice(-2)].join("-");
+    // Start from tomorrow; earlier than today can't be picked
+    var iso = function (d) {
+      return [d.getFullYear(), ("0" + (d.getMonth() + 1)).slice(-2), ("0" + d.getDate()).slice(-2)].join("-");
+    };
+    var day = new Date();
+    date.min = iso(day);
+    day.setDate(day.getDate() + 1);
+    if (!date.value) date.value = iso(day);
 
     form.addEventListener("submit", function (event) {
       event.preventDefault();
